@@ -1,0 +1,9 @@
+e2fsprogs
+btrfs-progs
+xfsprogs
+zfs-linux
+zfs-utils
+bcachefs-tools
+ntfs-3g
+exfatprogs
+

@@ -1,0 +1,4 @@
+cuarzo-desktop
+cuarzo-session
+greetd
+tuigreet

@@ -1,0 +1,7 @@
+umbriel
+noctalia
+noctalia-greeter
+luciole
+xdg-desktop-portal-umbriel
+greetd
+alacritty

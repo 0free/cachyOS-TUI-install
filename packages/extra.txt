@@ -1,0 +1,2 @@
+# User-selected extra packages (edited by cachyos-pkg-select.sh)
+# One package per line. Lines starting with # are ignored.noctalia
