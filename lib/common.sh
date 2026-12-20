@@ -137,7 +137,7 @@ enable_cuarzo_repo() {
 
 refresh_cuarzo_dynamic() {
   enable_cuarzo_repo
-  local file="$PKG_DIR/desktop-cuarzo-dynamic.txt"
+  local file="$PKG_DIR/cuarzo-dynamic.txt"
   {
     echo "# AUTO-GENERATED from home_cuarzo_Arch — do not hand-edit."
     echo "# Refreshed: $(date -Iseconds)"
